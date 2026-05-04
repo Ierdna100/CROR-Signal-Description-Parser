@@ -80,7 +80,7 @@ export function processRules() {
     );
     console.log("Rules with 3 bulb indications: ", rules.filter((rule) => rule.aspectVariants.some((variant) => variant.bulbs.length == 3)).length);
     console.log(
-        "Individual aspect varaiants with 3 bulb indications: ",
+        "Individual aspect variants with 3 bulb indications: ",
         rules
             .filter((rule) => rule.aspectVariants.some((variant) => variant.bulbs.length == 3))
             .map((rule) => rule.aspectVariants.filter((variant) => variant.bulbs.length == 3).length)
@@ -91,7 +91,7 @@ export function processRules() {
         rules.filter((rule) => rule.aspectVariants.some((variant) => variant.mastType != SignalTypes.Dwarf && variant.bulbs.length == 2)).length
     );
     console.log(
-        "Individual aspect varaiants with 2 bulb high mast indications: ",
+        "Individual aspect variants with 2 bulb high mast indications: ",
         rules
             .filter((rule) => rule.aspectVariants.some((variant) => variant.mastType != SignalTypes.Dwarf && variant.bulbs.length == 2))
             .map((rule) => rule.aspectVariants.filter((variant) => variant.mastType != SignalTypes.Dwarf && variant.bulbs.length == 2).length)
@@ -102,7 +102,7 @@ export function processRules() {
         rules.filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Staggered && variant.bulbs.length == 2)).length
     );
     console.log(
-        "Individual aspect varaiants with 2 bulb staggered indications: ",
+        "Individual aspect variants with 2 bulb staggered indications: ",
         rules
             .filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Staggered && variant.bulbs.length == 2))
             .map((rule) => rule.aspectVariants.filter((variant) => variant.mastType == SignalTypes.Staggered && variant.bulbs.length == 2).length)
@@ -113,7 +113,7 @@ export function processRules() {
         rules.filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Inline && variant.bulbs.length == 2)).length
     );
     console.log(
-        "Individual aspect varaiants with 2 bulb inline indications: ",
+        "Individual aspect variants with 2 bulb inline indications: ",
         rules
             .filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Inline && variant.bulbs.length == 2))
             .map((rule) => rule.aspectVariants.filter((variant) => variant.mastType == SignalTypes.Inline && variant.bulbs.length == 2).length)
@@ -121,7 +121,7 @@ export function processRules() {
     );
     console.log("Rules with 1 bulb indications: ", rules.filter((rule) => rule.aspectVariants.some((variant) => variant.bulbs.length == 1)).length);
     console.log(
-        "Individual aspect varaiants with 1 bulb indications: ",
+        "Individual aspect variants with 1 bulb indications: ",
         rules
             .filter((rule) => rule.aspectVariants.some((variant) => variant.bulbs.length == 1))
             .map((rule) => rule.aspectVariants.filter((variant) => variant.bulbs.length == 1).length)
@@ -132,7 +132,7 @@ export function processRules() {
         rules.filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Dwarf && variant.bulbs.length == 2)).length
     );
     console.log(
-        "Individual aspect varaiants with 2 bulb dwarf indications: ",
+        "Individual aspect variants with 2 bulb dwarf indications: ",
         rules
             .filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Dwarf && variant.bulbs.length == 2))
             .map((rule) => rule.aspectVariants.filter((variant) => variant.mastType == SignalTypes.Dwarf && variant.bulbs.length == 2).length)
@@ -143,7 +143,7 @@ export function processRules() {
         rules.filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Dwarf && variant.bulbs.length == 1)).length
     );
     console.log(
-        "Individual aspect varaiants with 1 bulb dwarf indications: ",
+        "Individual aspect variants with 1 bulb dwarf indications: ",
         rules
             .filter((rule) => rule.aspectVariants.some((variant) => variant.mastType == SignalTypes.Dwarf && variant.bulbs.length == 1))
             .map((rule) => rule.aspectVariants.filter((variant) => variant.mastType == SignalTypes.Dwarf && variant.bulbs.length == 1).length)
