@@ -1,0 +1,17 @@
+{
+  "name": "cror",
+  "version": "1.0.0",
+  "main": "cror.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/node": "^25.6.0",
+    "jsdom": "^27.0.1",
+    "node-html-parser": "^7.0.1"
+  },
+  "type": "module"
+}
